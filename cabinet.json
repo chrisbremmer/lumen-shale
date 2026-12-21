@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "jam-lumen-shale-cd399f86",
+  "title": "Lumen Shale",
+  "platform": "gbc",
+  "status": "development",
+  "supportedHardware": [
+    "Game Boy Color",
+    "ModRetro Chromatic"
+  ],
+  "changelog": "CHANGELOG.md",
+  "documents": [
+    "README.md",
+    "TESTING.md",
+    "STATUS.md"
+  ],
+  "builds": [
+    {
+      "rom": "dist/development/jam-lumen-shale-cd399f86-a.gbc",
+      "sha256": "cd399f864411f3e37fab2b173edb495809be8ad53280b8849c31a9fd9857b2fd",
+      "version": "0.1.0",
+      "channel": "development",
+      "tests": "Verified matching GBDK builds and controller replays in PyBoy and the Cabinet core."
+    }
+  ],
+  "genre": [
+    "Fossil rubbing puzzle"
+  ],
+  "description": "Each stroke flips your hand and cracks the band. Match the vein arrow for two patches, or spend wax on a single patch to keep the next move safe.",
+  "controls": [
+    "Start begins, retries a plate, or advances",
+    "A shifts up, B shifts down. Bands wrap.",
+    "Tap Right or Left as shown at top right. Each stroke costs one wax.",
+    "Rub other bands to cool cracks. A red band tears the print. Done bands can cool others.",
+    "Select opens or closes the field book."
+  ],
+  "instructions": "Uncover all four bands on each of three fossils. Every leftover wax earns a star. Six stars is perfect.",
+  "version": "0.1.0",
+  "screenshots": [
+    "cabinet/screenshots/01.png",
+    "cabinet/screenshots/02.png",
+    "cabinet/screenshots/03.png",
+    "cabinet/screenshots/04.png",
+    "cabinet/screenshots/05.png"
+  ],
+  "repository": "https://github.com/chrisbremmer/lumen-shale",
+  "tags": [
+    "Game jam"
+  ],
+  "cover": "cabinet/cover.png"
+}
